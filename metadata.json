@@ -1,0 +1,27 @@
+{
+  "cli_version": "dev",
+  "checkpoint_id": "01KX68Z6HFGAJ5QAK8587AQ4KM",
+  "strategy": "manual-commit",
+  "branch": "wsl-windows-browser-login",
+  "checkpoints_count": 6,
+  "files_touched": [
+    "cmd/entire/cli/login.go",
+    "cmd/entire/cli/login_test.go"
+  ],
+  "sessions": [
+    {
+      "metadata": "/0/metadata.json",
+      "transcript": "/0/full.jsonl",
+      "compact_transcript": "/0/transcript.jsonl",
+      "content_hash": "/0/content_hash.txt",
+      "prompt": "/0/prompt.txt"
+    }
+  ],
+  "token_usage": {
+    "input_tokens": 13802,
+    "cache_creation_tokens": 495495,
+    "cache_read_tokens": 7679555,
+    "output_tokens": 80030,
+    "api_call_count": 70
+  }
+}
