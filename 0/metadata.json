@@ -1,0 +1,147 @@
+{
+  "cli_version": "dev",
+  "checkpoint_id": "01KX69WTD49ZTZD2WQDFR2RXPG",
+  "session_id": "ac5b77b6-a288-4ffe-aa36-3a46e3c04c00",
+  "strategy": "manual-commit",
+  "created_at": "2026-07-10T15:21:25.914419479Z",
+  "branch": "wsl-windows-browser-login",
+  "checkpoints_count": 6,
+  "save_step_count": 1,
+  "files_touched": [],
+  "agent": "Claude Code",
+  "model": "claude-opus-4-8[1m]",
+  "turn_id": "442ba50e2a18",
+  "compact_transcript_start": 0,
+  "token_usage": {
+    "input_tokens": 22131,
+    "cache_creation_tokens": 560812,
+    "cache_read_tokens": 14157557,
+    "output_tokens": 120482,
+    "api_call_count": 101
+  },
+  "skill_events_version": 1,
+  "skill_events": [
+    {
+      "id": "prompt-skill-claude-code-grilling-2026-07-10T00:15:27.467155492Z",
+      "event_type": "prompt_invocation",
+      "skill": {
+        "name": "grilling"
+      },
+      "source": {
+        "agent": "claude-code",
+        "signal": "prompt_slash_command",
+        "confidence": "explicit"
+      },
+      "turn_id": "0ff6205dd498",
+      "timestamp": "2026-07-10T00:15:27.467155492Z",
+      "native": {
+        "command": "/grilling"
+      },
+      "collapse": {
+        "target": "user_message",
+        "label": "/grilling",
+        "default_collapsed": true
+      }
+    },
+    {
+      "id": "prompt-skill-claude-code-to-spec-2026-07-10T09:53:39.965344435Z",
+      "event_type": "prompt_invocation",
+      "skill": {
+        "name": "to-spec"
+      },
+      "source": {
+        "agent": "claude-code",
+        "signal": "prompt_slash_command",
+        "confidence": "explicit"
+      },
+      "turn_id": "9bdbbfc629b8",
+      "timestamp": "2026-07-10T09:53:39.965344435Z",
+      "native": {
+        "command": "/to-spec"
+      },
+      "collapse": {
+        "target": "user_message",
+        "label": "/to-spec",
+        "default_collapsed": true
+      }
+    },
+    {
+      "id": "prompt-skill-claude-code-to-tickets-2026-07-10T13:41:51.058758776Z",
+      "event_type": "prompt_invocation",
+      "skill": {
+        "name": "to-tickets"
+      },
+      "source": {
+        "agent": "claude-code",
+        "signal": "prompt_slash_command",
+        "confidence": "explicit"
+      },
+      "turn_id": "a5d4b7319a96",
+      "timestamp": "2026-07-10T13:41:51.058758776Z",
+      "native": {
+        "command": "/to-tickets"
+      },
+      "collapse": {
+        "target": "user_message",
+        "label": "/to-tickets",
+        "default_collapsed": true
+      }
+    },
+    {
+      "id": "prompt-skill-claude-code-implement-2026-07-10T14:59:34.026878872Z",
+      "event_type": "prompt_invocation",
+      "skill": {
+        "name": "implement"
+      },
+      "source": {
+        "agent": "claude-code",
+        "signal": "prompt_slash_command",
+        "confidence": "explicit"
+      },
+      "turn_id": "442ba50e2a18",
+      "timestamp": "2026-07-10T14:59:34.026878872Z",
+      "native": {
+        "command": "/implement"
+      },
+      "collapse": {
+        "target": "user_message",
+        "label": "/implement",
+        "default_collapsed": true
+      }
+    },
+    {
+      "id": "claude-skill-toolu_01UYgBo2LFKtVeeiH9PTPE3J",
+      "event_type": "tool_invocation",
+      "skill": {
+        "name": "code-review"
+      },
+      "source": {
+        "agent": "claude-code",
+        "signal": "skill_tool_use",
+        "confidence": "explicit"
+      },
+      "turn_id": "442ba50e2a18",
+      "transcript_anchor": {
+        "unit": "line",
+        "start": 433,
+        "end": 434,
+        "entry_ids": [
+          "61554ddd-c60d-4972-81ac-847a20ff07fb"
+        ],
+        "tool_use_id": "toolu_01UYgBo2LFKtVeeiH9PTPE3J"
+      },
+      "native": {
+        "tool_name": "Skill",
+        "tool_use_id": "toolu_01UYgBo2LFKtVeeiH9PTPE3J"
+      },
+      "collapse": {
+        "target": "tool_pair",
+        "label": "Skill: code-review",
+        "default_collapsed": true
+      }
+    }
+  ],
+  "session_metrics": {
+    "turn_count": 6
+  }
+}
