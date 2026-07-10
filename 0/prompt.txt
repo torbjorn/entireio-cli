@@ -1,0 +1,63 @@
+we are currently in the branch of an upstream PR. I tried rebasing it to main here, in this fork, but there are several issues, can you help me make sense of it?
+
+---
+
+ok, I aborted and we are back on main. can we use any of this to arrive at a state where we can run "entire login" succesfully in a minimalistic or headless environment?
+
+---
+
+something else, we are now in WSL, usually when I need a browser to login, it opens my windows browser, which is fine, since thats where im typically loged in to google and github and entra id etc. , but with "entire login" it opens a wsl browser, can we make it use the windows browser instead?
+
+---
+
+/grilling
+
+---
+
+/to-spec
+
+---
+
+/to-tickets
+
+---
+
+/implement these in order
+
+---
+
+my fork for now
+
+---
+
+can we test it functionally locally afterwards?
+
+---
+
+wait, I saw example.com in my browser
+
+---
+
+it worked!
+
+---
+
+ok, do a final search in upstream issues, see if this functionality exists
+
+---
+
+ok, suggest an issue text for this upstream, after that i mean to push the PR upstream
+
+---
+
+ok, first, I have this:
+
+tlind@LT-PF5R3CGR:~$ which entire
+/home/tlind/.local/bin/entire
+tlind@LT-PF5R3CGR:~$ entire version
+Entire CLI 0.8.42
+Go version: go1.26.4
+OS/Arch: linux/amd64
+tlind@LT-PF5R3CGR:~$
+
+secondly, can we rewrite the commit messages so we dont reference arbitrary issues?
